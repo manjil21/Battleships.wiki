@@ -1,8 +1,6 @@
 
-Primary coding standards/conventions we will use:
-https://docs.microsoft.com/en-us/dotnet/csharp/programming-guide/inside-a-program/coding-conventions
+Primary coding standards/conventions we will use "This":https://docs.microsoft.com/en-us/dotnet/csharp/programming-guide/inside-a-program/coding-conventions
 
-Naming conventions also for reference:
-https://imgur.com/a/FuSTfXr
-Courtesy of 
-https://github.com/ktaranov/naming-convention/blob/master/C%23%20Coding%20Standards%20and%20Naming%20Conventions.md
+Also for reference:
+"Naming conventions":https://imgur.com/a/FuSTfXr
+Courtesy of "https://github.com/ktaranov/naming-convention/blob/master/C%23%20Coding%20Standards%20and%20Naming%20Conventions.md":This

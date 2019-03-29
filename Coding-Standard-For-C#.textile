@@ -1,6 +1,6 @@
-
+!https://i.imgur.com/InBgmlV.jpg!
 Primary coding standards/conventions we will use "This":https://docs.microsoft.com/en-us/dotnet/csharp/programming-guide/inside-a-program/coding-conventions
 
 Also for reference:
-"Naming conventions":https://imgur.com/a/FuSTfXr
+"Naming conventions":https://i.imgur.com/InBgmlV.jpg
 Courtesy of "https://github.com/ktaranov/naming-convention/blob/master/C%23%20Coding%20Standards%20and%20Naming%20Conventions.md":This

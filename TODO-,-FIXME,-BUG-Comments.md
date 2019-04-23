@@ -1,1 +1,3 @@
-.
+# Bugs in C# version of Battleships
+
+1) When clicking on a tile, the ship is spawned two tiles below the clicked tile

@@ -1,7 +1,7 @@
 # BUGS
 
-1) When clicking on a tile, the ship is spawned three tiles below the clicked tile. //FIXED by Azat
-
+1. When clicking on a tile, the ship is spawned three tiles below the clicked tile. //FIXED by Azat
+2. Bug when clicking on the vertical/horizontal ship deployment.
 
 
 # FIXME

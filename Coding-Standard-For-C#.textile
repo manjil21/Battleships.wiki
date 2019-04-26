@@ -6,7 +6,7 @@ Also for reference:
 Courtesy of "https://github.com/ktaranov/naming-convention/blob/master/C%23%20Coding%20Standards%20and%20Naming%20Conventions.md":This
 
 
-bc
+```
 public static void HandleDiscoveryInput()
 	{
         if (SwinGame.KeyTyped(KeyCode.EscapeKey)) {
@@ -17,4 +17,4 @@ public static void HandleDiscoveryInput()
 			DoAttack();
 		}
 	}
-bc
+```

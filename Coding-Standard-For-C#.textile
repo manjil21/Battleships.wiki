@@ -4,3 +4,17 @@ Primary coding standards/conventions we will use "This":https://docs.microsoft.c
 Also for reference:
 "Naming conventions":https://i.imgur.com/InBgmlV.jpg
 Courtesy of "https://github.com/ktaranov/naming-convention/blob/master/C%23%20Coding%20Standards%20and%20Naming%20Conventions.md":This
+
+
+bc
+public static void HandleDiscoveryInput()
+	{
+        if (SwinGame.KeyTyped(KeyCode.EscapeKey)) {
+			GameController.AddNewState(GameState.ViewingGameMenu);
+		}
+
+		if (SwinGame.MouseClicked(MouseButton.LeftButton)) {
+			DoAttack();
+		}
+	}
+bc
